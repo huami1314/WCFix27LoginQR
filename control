@@ -1,0 +1,9 @@
+Package: com.huami.WCFix27LoginQR
+Name: WCFix27LoginQR
+Version: 1.0-1
+Architecture: iphoneos-arm
+Description: Fix WeChat iPad QR login display on iOS 27 beta
+Maintainer: huami
+Author: huami
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
